@@ -1,0 +1,12 @@
+node_modules/
+lib/
+dist/
+test-out/
+lockdiff-out/
+*.log
+.DS_Store
+.env*.local
+.vercel/
+# internal working assets — kept locally, never published
+delivery/
+gumroad-assets/

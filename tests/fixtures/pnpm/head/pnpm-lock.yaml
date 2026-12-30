@@ -1,0 +1,98 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+
+importers:
+
+  .:
+    dependencies:
+      express:
+        specifier: ^4.19.0
+        version: 4.19.0
+      react:
+        specifier: ^18.2.0
+        version: 18.2.0
+      '@northwind/pdf-worker':
+        specifier: ^1.2.0
+        version: 1.2.6
+    devDependencies:
+      typescript:
+        specifier: ^5.4.2
+        version: 5.4.2
+
+packages:
+
+  express@4.19.0:
+    resolution: {integrity: sha512-DDDD}
+    engines: {node: '>= 0.10.0'}
+
+  react@18.2.0:
+    resolution: {integrity: sha512-BBBB}
+    engines: {node: '>=0.10.0'}
+
+  typescript@5.4.2:
+    resolution: {integrity: sha512-EEEE}
+    hasBin: true
+
+  '@northwind/pdf-worker@1.2.6':
+    resolution: {integrity: sha512-FFFF}
+    hasBin: true
+    requiresBuild: true
+
+  canvas-native@2.0.0:
+    resolution: {integrity: sha512-GGGG}
+    requiresBuild: true
+
+  native-binary@0.9.0:
+    resolution: {integrity: sha512-HHHH}
+    os: [linux]
+    cpu: [x64]
+
+  git-pkg@1.0.0:
+    resolution: {commit: 3f2a1c9d4e5f60718293a4b5c6d7e8f901234567, repo: git+ssh://git@github.com/someone/git-pkg.git, type: git}
+
+  custom-hook@0.3.0:
+    resolution: {tarball: 'https://registry.example-mirror.dev/custom-hook/-/custom-hook-0.3.0.tgz', integrity: sha512-IIII}
+
+  old-helper@1.1.0:
+    resolution: {integrity: sha512-JJJJ}
+    deprecated: old-helper is no longer maintained
+
+snapshots:
+
+  express@4.19.0:
+    dependencies:
+      cookie: 0.5.1
+      debug: 2.6.10
+
+  cookie@0.5.1: {}
+
+  debug@2.6.10:
+    dependencies:
+      ms: 2.0.0
+
+  ms@2.0.0: {}
+
+  react@18.2.0: {}
+
+  typescript@5.4.2: {}
+
+  '@northwind/pdf-worker@1.2.6':
+    dependencies:
+      old-helper: 1.1.0
+      canvas-native: 2.0.0
+
+  canvas-native@2.0.0:
+    dependencies:
+      node-gyp: 10.1.0
+
+  node-gyp@10.1.0: {}
+
+  native-binary@0.9.0: {}
+
+  git-pkg@1.0.0: {}
+
+  custom-hook@0.3.0: {}
+
+  old-helper@1.1.0: {}

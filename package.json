@@ -1,0 +1,43 @@
+{
+  "name": "lockdiff",
+  "version": "0.1.0",
+  "description": "LockDiff — read a lockfile diff in plain English. New packages, install scripts, license changes, native builds, size jumps and registry switches — CLI, GitHub Action and a 100% local web analyzer.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["lockfile", "package-lock.json", "pnpm-lock.yaml", "yarn.lock", "supply-chain", "npm", "github-action", "cli", "license-check", "install-scripts"],
+  "homepage": "https://lockdiff.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lovesm0631-glitch/lockdiff.git"
+  },
+  "bin": {
+    "lockdiff": "./lib/cli/index.js"
+  },
+  "main": "./lib/core/index.js",
+  "exports": {
+    ".": "./lib/core/index.js"
+  },
+  "files": ["lib", "action.yml", "LICENSE", "README.md", "README.ko.md"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "prepare": "node scripts/build-lib.mjs",
+    "build": "node build.mjs",
+    "test": "node build.mjs && node --test tests/unit.test.mjs && node --test tests/license-limit.test.mjs && node --test tests/seo.test.mjs",
+    "test:cli": "node --test tests/cli.test.mjs",
+    "serve": "node tests/dev-server.mjs",
+    "e2e": "bash tests/run-local.sh tests/e2e.py",
+    "images": "python3 tools/make-og.py",
+    "test:all": "npm test && npm run test:cli",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "esbuild": "0.24.2",
+    "typescript": "5.7.2"
+  }
+}

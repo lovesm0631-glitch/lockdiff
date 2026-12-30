@@ -1,0 +1,10 @@
+{
+  "name": "northwind-web",
+  "version": "1.0.0",
+  "dependencies": {
+    "@northwind/pdf-worker": "^1.2.0",
+    "git-pkg": "^1.0.0",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {}
+}
